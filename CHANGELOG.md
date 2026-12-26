@@ -6,7 +6,7 @@ Release entries are added after changes are merged and published. Work that is n
 
 ## Unreleased
 - Refreshed the public roadmap to reflect current project stages, open engineering gates, visual-design sequencing, and portfolio simplification reviews.
-- Continued coordinated development across the 20-project portfolio, with explicit functional, testing, accessibility, preview, and documentation completion gates.
+- Continued coordinated development across the 21-project portfolio, with explicit functional, testing, accessibility, preview, and documentation completion gates.
 - Added automated estimator regression coverage and developer setup guidance to Daymark Toolkit (merged PRs #12 and #13).
 - Consolidated QueueLess TT's changelog headings (merged PR #4).
 - Reconciled the Master Project Execution Hub with current merge records, outstanding dependencies, and project-wide documentation standards.
