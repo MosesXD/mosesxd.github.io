@@ -20,12 +20,15 @@ The site is built with HTML, CSS, and JavaScript and is hosted as a static websi
 | Roadmap | Completed work, current improvements, and future ideas |
 | Games | Game development ideas and progress |
 | Updates | Visitor-friendly development log |
-| About | Personal introduction, gaming library, and Now Playing card |\n| Anime | MyAnimeList profile and anime-list display |
+| About | Personal introduction, gaming library, and Now Playing card |
+| Anime | MyAnimeList profile and anime-list display |
 | Links | Online profiles and contact links |
 | Services | Website service information and pricing |
 | Partners | Partner and featured content |
 | Lab | Experiments and learning progress |
-| Support | PayPal and WiPay QR support options |\n| Privacy | Visitor and client-information privacy notice |\n| Terms | General website terms; paid client work uses a separate written agreement |
+| Support | PayPal and WiPay QR support options |
+| Privacy | Visitor and client-information privacy notice |
+| Terms | General website terms; paid client work uses a separate written agreement |
 | Trading | Preview only; no forms, payments, or offers |
 | Gallery | Placeholder page |
 | Dashboard | Layout preview only; not a live data dashboard |
@@ -59,7 +62,10 @@ Swarm Studio is a separate experiment. Its cursor effect is not integrated into 
 
 Some features still need live-provider or real-device verification. The public roadmap distinguishes implemented work from items that still need testing. The Privacy and Terms pages explain website data handling and general site use; each paid client project still needs its own agreed written scope and terms.
 
-## Client services\nThe Services page lists small website projects and starting prices. Enquiries are handled through the listed contact options. Before accepting a project, confirm the scope, final price and currency, timeline, revisions, deposit/payment schedule, cancellation terms, client-provided content, hosting/domain responsibilities and handover in a written agreement. The site does not currently provide an automated booking or checkout form.\n\n## Last.fm Now Playing
+## Client services
+The Services page lists small website projects and starting prices. Enquiries are handled through the listed contact options. Before accepting a project, confirm the scope, final price and currency, timeline, revisions, deposit/payment schedule, cancellation terms, client-provided content, hosting/domain responsibilities and handover in a written agreement. The site does not currently provide an automated booking or checkout form.
+
+## Last.fm Now Playing
 The About page includes a Now Playing interface backed by optional serverless endpoints. Netlify uses /.netlify/functions/now-playing; Vercel uses /api/now-playing. Both require the private LASTFM_API_KEY and LASTFM_USER environment variables.
 
 GitHub Pages is static and cannot run serverless functions. The live integration depends on a separately hosted endpoint and correctly configured provider variables. A successful production response still needs to be verified. Credentials must never be committed or exposed in browser JavaScript.
