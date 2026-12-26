@@ -32,7 +32,7 @@ This is the detailed development checklist. The public-facing summary is at http
 - [ ] Test the client enquiry path from the live Services page and prepare a simple project-brief checklist.
 - [ ] Confirm Trinidad and Tobago business-registration, tax and record-keeping requirements before trading; obtain local professional advice where needed.
 - [ ] Review the Privacy Policy against the actual client-information and payment workflow before collecting client details.
-- [ ] Confirm Last.fm provider environment variables and a successful live Now Playing response. The GitHub Pages About page currently calls the Vercel API; both public endpoints returned HTTP 502 on 26 December 2026, so inspect Vercel runtime logs and production environment configuration before changing credentials or code.
+- [x] Confirm the Last.fm feature's current availability requirement with the owner: it depends on the Vercel Pro plan. The feature is expected to be unavailable when that plan is not active; preserve the existing API setup and credentials. Do not treat this plan-dependent behaviour as a code defect or change the integration without new evidence.
 - [ ] Recheck official and concept repository links as the projects evolve.
 
 ## Planned or optional
