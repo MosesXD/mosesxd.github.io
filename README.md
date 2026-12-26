@@ -20,12 +20,12 @@ The site is built with HTML, CSS, and JavaScript and is hosted as a static websi
 | Roadmap | Completed work, current improvements, and future ideas |
 | Games | Game development ideas and progress |
 | Updates | Visitor-friendly development log |
-| About | Personal introduction, gaming library, and Now Playing card |
+| About | Personal introduction, gaming library, and Now Playing card |\n| Anime | MyAnimeList profile and anime-list display |
 | Links | Online profiles and contact links |
 | Services | Website service information and pricing |
 | Partners | Partner and featured content |
 | Lab | Experiments and learning progress |
-| Support | PayPal and WiPay QR support options |
+| Support | PayPal and WiPay QR support options |\n| Privacy | Visitor and client-information privacy notice |\n| Terms | General website terms; paid client work uses a separate written agreement |
 | Trading | Preview only; no forms, payments, or offers |
 | Gallery | Placeholder page |
 | Dashboard | Layout preview only; not a live data dashboard |
@@ -52,14 +52,14 @@ Swarm Studio is a separate experiment. Its cursor effect is not integrated into 
 - Motion and scroll effects that respect reduced-motion preferences.
 - Project cards with clear statuses and separate official/concept links.
 - Gaming library with currently playing, previously played, comeback, and want-to-play sections.
-- Services page with TTD and USD price display.
+- Services page with TTD and USD starting prices, project process, payment stages, FAQs, and contact options for paid website enquiries.
 - Partner and labelled-ad configuration.
 - Support page with PayPal and WiPay QR options.
 - Share previews, sitemap, and cookie-free visitor analytics through Umami.
 
-Some features still need live-provider or real-device verification. The public roadmap distinguishes implemented work from items that still need testing.
+Some features still need live-provider or real-device verification. The public roadmap distinguishes implemented work from items that still need testing. The Privacy and Terms pages explain website data handling and general site use; each paid client project still needs its own agreed written scope and terms.
 
-## Last.fm Now Playing
+## Client services\nThe Services page lists small website projects and starting prices. Enquiries are handled through the listed contact options. Before accepting a project, confirm the scope, final price and currency, timeline, revisions, deposit/payment schedule, cancellation terms, client-provided content, hosting/domain responsibilities and handover in a written agreement. The site does not currently provide an automated booking or checkout form.\n\n## Last.fm Now Playing
 The About page includes a Now Playing interface backed by optional serverless endpoints. Netlify uses /.netlify/functions/now-playing; Vercel uses /api/now-playing. Both require the private LASTFM_API_KEY and LASTFM_USER environment variables.
 
 GitHub Pages is static and cannot run serverless functions. The live integration depends on a separately hosted endpoint and correctly configured provider variables. A successful production response still needs to be verified. Credentials must never be committed or exposed in browser JavaScript.
@@ -89,7 +89,7 @@ HTML, CSS, JavaScript, Git, GitHub, GitHub Pages, and optional Vercel/Netlify se
 ## Security and privacy
 - Do not commit passwords, API keys, private tokens, or bank details.
 - Keep integration credentials in the relevant hosting provider's environment settings.
-- The website does not process payments itself; support links lead to payment providers.
+- The website has no visitor checkout or payment-card form. Paid website-service payments are arranged separately after a written quote is agreed; support links lead to external payment providers.
 - Visitor analytics are configured without cookies.
 
 ## Development status
