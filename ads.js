@@ -55,6 +55,8 @@ window.MH_ADS = [
     text: "Your vision. Our creation. Their attention.",
     url: "https://www.instagram.com/hollowheartadvertisment?utm_source=qr&knvt=aGtldWFtbnFzcHUx",
     cta: "View Instagram",
+    image: "images/ads/hollow-heart-advertising.webp",
+    alt: "Hollow Heart Advertising silver crowned HH logo",
     active: true
   },
   {
