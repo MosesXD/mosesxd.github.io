@@ -48,14 +48,16 @@ window.MH_ADS = [
     active: true                 // switch to true when your prices are final
   },
   {
-    id: "triniskills",            // your brother's site
+    id: "hollow-heart-advertising",
     slot: "partners",
-    label: "Partner",
-    title: "TriniSkills",
-    text: "Connects skilled people in Trinidad and Tobago with customers who need their services.",
-    url: "https://triniskills.onhercules.app/",
-    cta: "Visit site",
-    active: true                 // switch to true once your brother says the wording is OK
+    label: "Featured",
+    title: "Hollow Heart Advertising",
+    text: "Your vision. Our creation. Their attention.",
+    url: "https://www.instagram.com/hollowheartadvertisment?utm_source=qr&knvt=aGtldWFtbnFzcHUx",
+    cta: "View Instagram",
+    image: "images/ads/hollow-heart-advertising.svg",
+    alt: "Hollow Heart Advertising silver crowned HH logo",
+    active: true
   },
   {
     id: "gabbys'-clothing",
