@@ -128,6 +128,8 @@ h1 span {
 
 .section { padding: 7rem 7%; max-width: 1250px; margin: auto; scroll-margin-top: 5rem; }
 .section h2 { font-size: clamp(2rem, 5vw, 3.7rem); letter-spacing: -.05em; margin-bottom: 2rem; }
+/* Semantic page headings keep the existing section-title appearance. */
+.section > .page-title { font-size: clamp(2rem, 5vw, 3.7rem); letter-spacing: -.05em; margin: .83em 0 2rem; line-height: normal; }
 
 .about-grid, .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
 .about-grid .large { grid-column: span 2; }
