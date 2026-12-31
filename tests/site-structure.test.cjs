@@ -19,7 +19,7 @@ function walk(directory) {
 }
 
 function withoutComments(source) {
-  return source.replace(/<!--[\\s\\S]*?-->/g, "");
+  return source.replace(/<!--[\s\S]*?-->/g, "");
 }
 
 function localTarget(fromFile, reference) {
@@ -28,15 +28,14 @@ function localTarget(fromFile, reference) {
   if (!pathname) return fromFile;
 
   const decoded = decodeURIComponent(pathname);
-  return path.resolve(pathname.startsWith("/")
-    ? root
-    : path.dirname(fromFile), pathname.startsWith("/")
-      ? "." + decoded
-      : decoded);
+  return path.resolve(
+    pathname.startsWith("/") ? root : path.dirname(fromFile),
+    pathname.startsWith("/") ? "." + decoded : decoded
+  );
 }
 
 function idsIn(source) {
-  return new Set([...source.matchAll(/\\bid=["']([^"']+)["']/gi)].map(match => match[1]));
+  return new Set([...source.matchAll(/\bid=["']([^"']+)["']/gi)].map(match => match[1]));
 }
 
 const htmlFiles = walk(root).sort();
@@ -44,19 +43,19 @@ const htmlFiles = walk(root).sort();
 for (const file of htmlFiles) {
   const relative = path.relative(root, file);
   const source = withoutComments(fs.readFileSync(file, "utf8"));
-  const main = source.match(/<main\\b[\\s\\S]*?<\\/main>/i);
+  const main = source.match(/<main\b[\s\S]*?<\/main>/i);
 
   test(relative + " has exactly one page-level h1", () => {
     assert.ok(main, "Expected a main landmark");
-    const count = (main[0].match(/<h1\\b/gi) || []).length;
+    const count = (main[0].match(/<h1\b/gi) || []).length;
     assert.equal(count, 1, "Expected one h1 inside main, found " + count);
   });
 
   test(relative + " has valid local links and assets", () => {
-    const references = [...source.matchAll(/\\b(?:href|src|poster)=["']([^"']+)["']/gi)];
+    const references = [...source.matchAll(/\b(?:href|src|poster)=["']([^"']+)["']/gi)];
     for (const match of references) {
       const reference = match[1].trim();
-      if (!reference || /^(?:https?:|mailto:|tel:|data:|javascript:|\\/\\/)/i.test(reference)) continue;
+      if (!reference || /^(?:https?:|mailto:|tel:|data:|javascript:|\/\/)/i.test(reference)) continue;
 
       const target = localTarget(file, reference);
       assert.ok(target === root || target.startsWith(root + path.sep), "Local reference escapes site root: " + reference);
