@@ -3,7 +3,7 @@ name: Validate site structure
 on:
   pull_request:
     paths:
-      - "**.html"
+      - "**/*.html"
       - "style.css"
       - "tests/site-structure.test.cjs"
       - ".github/workflows/validate-site-structure.yml"
@@ -11,7 +11,7 @@ on:
     branches:
       - main
     paths:
-      - "**.html"
+      - "**/*.html"
       - "style.css"
       - "tests/site-structure.test.cjs"
       - ".github/workflows/validate-site-structure.yml"
